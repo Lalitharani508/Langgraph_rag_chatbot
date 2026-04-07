@@ -1,0 +1,6 @@
+langgraph 
+langchain 
+langchain-openai 
+chromadb 
+pypdf 
+python-dotenv
